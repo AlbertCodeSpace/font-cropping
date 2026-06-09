@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# 字体源文件与裁剪产物：默认不入库，避免仓库膨胀 / 版权问题
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# OS / 编辑器
+.DS_Store
+.idea/
+.vscode/
